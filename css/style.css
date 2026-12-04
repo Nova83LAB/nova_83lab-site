@@ -929,7 +929,7 @@ a.notice-item-title:hover{ color: var(--cyan); }
 .tips-media audio{ display: block; width: 100%; }
 .tips-media video{ display: block; width: 100%; max-width: 340px; height: auto; border-radius: var(--radius); background: #000; }
 .tips-media small{ display: block; margin-top: 8px; color: var(--text-dim); font-size: .75rem; }
-.tips-media .tips-media-more{ display: inline-block; margin-top: 10px; font-size: .85rem; }
+.tips-media .tips-media-more{ display: inline-block; margin-top: 10px; margin-right: 1.2em; font-size: .85rem; }
 
 /* --------------------------------- video gallery (videos.html) --------------------------------- */
 .video-grid{
