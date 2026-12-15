@@ -1,0 +1,26 @@
+# NOVA_83LAB
+
+> 京都府木津川市山城町の整備工場です。車検代行・一般整備から、スズキ ジムニー（SJ30〜JB64/JB74）のリフトアップ・足回りカスタム・パーツ取付まで、店主がひとりで手がけています。木津川市・京田辺市・精華町・奈良市など近隣からのご相談が中心です。
+
+## 店の基本情報
+- 所在地: 京都府木津川市山城町平尾東古川35-1
+- 電話: 080-5723-2797（営業・勧誘のお電話はお断りしています）
+- 営業時間: 9:00〜18:00、定休日なし。出張作業などで不在のことがあるため、ご来店前にご連絡ください
+- 臨時休業・年末年始のお休みは、公式サイトのトップページでお知らせしています
+- アクセス: 道が狭く分かりにくいため、JR棚倉駅に着いたらお電話ください。ご案内します
+- お見積り: LINEで車検証や車の写真を送ると、見積りをお返事します
+- お支払い: 現金・銀行振込・PayPay（クレジットカードは使えません）
+- 代車はありません。引き取り・納車には対応しています
+
+## サービス
+- [車検代行](https://nova83lab.github.io/nova_83lab-site/shaken.html): 法定費用込みの目安で、軽自動車¥65,000〜、普通車（小型）¥75,000〜、普通車（中型）¥90,000〜、ミニバン・SUV¥100,000〜（工賃・代行手数料は税別）
+- [一般整備・点検](https://nova83lab.github.io/nova_83lab-site/maintenance.html): オイル・消耗品の交換、異音や不調の診断
+- [カスタム](https://nova83lab.github.io/nova_83lab-site/custom.html): ジムニーのリフトアップ、サスペンションなど足回りのカスタム、社外パーツや持ち込みパーツの取付
+- [料金の目安](https://nova83lab.github.io/nova_83lab-site/price.html)
+- [よくある質問](https://nova83lab.github.io/nova_83lab-site/faq.html)
+
+## 読みもの
+- [ジムニーの豆知識](https://nova83lab.github.io/nova_83lab-site/tips.html): 締め付けトルクや点検の目安、車種ごとの注意点
+- [症状から探す](https://nova83lab.github.io/nova_83lab-site/symptoms.html)
+- [ブログ（Nova_83LAB-Blog）](https://nova83lab.art.blog/): 整備や車検の実例と豆知識
+- [代表メッセージ](https://nova83lab.github.io/nova_83lab-site/profile.html)
