@@ -30,6 +30,7 @@
 
   /* ink colours for text sitting ON a bright accent chip */
   --on-accent:     #16150f;
+  --page-top:      clamp(94px, 10vw, 128px); /* 下層ページ上部の余白（固定ヘッダーの高さを含む） */
 
   --text:          #f0ece1;
   --text-dim:      #b8b1a1;
