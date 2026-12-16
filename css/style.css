@@ -192,7 +192,7 @@ section{
 .logo{ display:flex; align-items:center; gap:10px; }
 .logo-mark{
   font-family: var(--font-mono); font-weight: 700; font-size: .75rem;
-  color: #fff; background: var(--cyan);
+  color: var(--on-accent); background: var(--cyan);
   padding: 4px 8px; border-radius: var(--radius-sm);
 }
 .logo-text{ font-family: var(--font-display); font-weight: 800; letter-spacing: .04em; font-size: 1rem; color: var(--dtext); }
@@ -325,7 +325,7 @@ section{
 .btn:active{ transform: translateY(0); }
 .btn-primary{
   background: var(--cyan);
-  color: #fff; font-weight: 700;
+  color: var(--on-accent); font-weight: 700;
   box-shadow: var(--shadow-sm);
 }
 .btn-primary:hover{ background: var(--cyan-dim); box-shadow: var(--shadow-md); transform: translateY(-2px); }
@@ -459,7 +459,7 @@ section{
 .service-card-top{ display:flex; justify-content: space-between; align-items:center; margin-bottom: 14px; }
 .service-tag{
   font-family: var(--font-mono); font-size: .62rem; letter-spacing: .08em;
-  color: #fff; background: var(--cyan); padding: 4px 9px; border-radius: var(--radius-sm); font-weight:700;
+  color: var(--on-accent); background: var(--cyan); padding: 4px 9px; border-radius: var(--radius-sm); font-weight:700;
 }
 .service-tag-wip{ background: var(--amber); }
 .service-no{ font-family: var(--font-mono); color: var(--text-dimmer); font-size: .8rem; }
@@ -972,7 +972,7 @@ a.notice-item-title:hover{ color: var(--cyan); }
 }
 .quote-step-no{
   display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px;
-  border-radius: 50%; background: var(--cyan); color: #fff; font-family: var(--font-mono); font-size: .8rem;
+  border-radius: 50%; background: var(--cyan); color: var(--on-accent); font-family: var(--font-mono); font-size: .8rem;
 }
 .quote-hint{ margin: 12px 0 0; color: var(--text-dim); font-size: .8rem; line-height: 1.7; }
 .quote-form-wrap{ margin-top: 24px; border-top: 1px solid var(--line); padding-top: 16px; }
@@ -1121,9 +1121,9 @@ a.notice-item-title:hover{ color: var(--cyan); }
     min-height: 48px; border-radius: var(--radius); font-weight: 700; font-size: .9rem; white-space: nowrap;
     color: var(--dtext); border: 1px solid var(--dline-strong);
   }
-  .callbar a.callbar-main{ background: var(--cyan); color: #fff; border-color: var(--cyan); }
+  .callbar a.callbar-main{ background: var(--cyan); color: var(--on-accent); border-color: var(--cyan); }
   .callbar a span{ text-align: center; line-height: 1.25; }
-  .callbar a small{ display: block; font-size: .66rem; font-weight: 500; opacity: .8; }
+  .callbar a small{ display: block; font-size: .72rem; font-weight: 500; opacity: 1; }
   body.has-callbar{ padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 360px){
@@ -1467,3 +1467,16 @@ body{
 .faq-item summary:focus-visible{ outline: 2px solid var(--cyan); outline-offset: 2px; border-radius: var(--radius); }
 .faq-item p{ margin: 0; padding: 0 18px 18px 40px; line-height: 1.9; }
 .faq-item p a{ color: var(--cyan-dim); }
+
+/* トップの年末年始のお知らせ: 固定ヘッダーの下に出し、続くメイン画像との間を詰める */
+#holiday-notice{ margin-top: 84px; }
+#holiday-notice + .hero{ min-height: 0; padding-top: 48px; }
+
+/* スマホで長いリンク文が画面からはみ出さないように折り返す */
+@media (max-width: 860px){
+  .mid-cta p a{ white-space: normal; }
+}
+
+/* 見た目は変えず、言語切替とメニューの押せる範囲を44px以上に広げる */
+.lang-toggle, .nav-toggle{ position: relative; }
+.lang-toggle::after, .nav-toggle::after{ content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: 44px; transform: translate(-50%, -50%); }
