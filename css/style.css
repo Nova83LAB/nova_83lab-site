@@ -506,6 +506,13 @@ section{
   border: 1px solid var(--line); border-left: 3px solid var(--yellow);
   border-radius: var(--radius); background: var(--panel); box-shadow: var(--shadow-sm);
 }
+/* 画面の端に付かないよう、ほかの枠と同じ左右の余白を取る(タブレット 32px / スマホ 20px) */
+@media (max-width: 1244px){
+  .notice-bar{ margin-left: 32px; margin-right: 32px; }
+}
+@media (max-width: 640px){
+  .notice-bar{ margin-left: 20px; margin-right: 20px; }
+}
 .notice-bar-head{ margin-bottom: 12px; }
 .notice-bar-tag{
   display: inline-flex; align-items: center; gap: 6px;
