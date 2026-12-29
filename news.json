@@ -15,6 +15,12 @@
     "pinned": true
   },
   {
+    "date": "2026-12-29",
+    "title": "作業事例に「JB23ジムニー 車検・ヘッドライト光軸調整／ロッドエンドのブーツ交換」を追加しました",
+    "en": "New work: JB23 Jimny Shaken Inspection, Headlight Aim Adjustment & Rod End Boot Replacement",
+    "url": "work-maintenance-15.html"
+  },
+  {
     "date": "2026-11-23",
     "title": "イベント参加レポート「DriveFun（名阪スポーツランド）」を追加しました",
     "en": "Added an event report: DriveFun at Meihan Sportsland",
@@ -127,17 +133,5 @@
     "title": "豆知識に「車のエアコンからぬるい風しか出ない原因」を追加しました",
     "en": "New tip: Why Your Car A/C Only Blows Lukewarm Air",
     "url": "tips-22.html"
-  },
-  {
-    "date": "2026-10-26",
-    "title": "豆知識に「ジムニーのオイル交換とドレンボルトのトルク」を追加しました",
-    "en": "New tip: Jimny Oil Change: Drain Bolt Torque by Model",
-    "url": "tips-18.html"
-  },
-  {
-    "date": "2026-10-26",
-    "title": "豆知識に「ジムニーの寸法と最小回転半径」を追加しました",
-    "en": "New tip: Jimny Dimensions & Turning Radius by Model",
-    "url": "tips-17.html"
   }
 ]
