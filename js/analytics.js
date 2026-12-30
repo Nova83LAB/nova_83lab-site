@@ -85,7 +85,7 @@
       track("generate_lead", { method: "email", link_location: where });
     } else if (/works\.do|worksmobile\.com/.test(href)){
       track("generate_lead", { method: "lineworks", link_location: where });
-    } else if (/line\.me\//.test(href)){
+    } else if (/line\.me\/|lin\.ee\//.test(href)){
       track("generate_lead", { method: "line_official", link_location: where });
     } else if (/instagram\.com/.test(href)){
       track("click_instagram", { link_url: href, link_location: where });
